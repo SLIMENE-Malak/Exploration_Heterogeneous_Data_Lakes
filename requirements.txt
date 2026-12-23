@@ -1,0 +1,9 @@
+# Versions à verrouiller par l'équipe après validation de l'environnement commun.
+pandas
+numpy
+pydantic>=2
+networkx
+scikit-learn
+pyyaml          # lecture de config/pipeline.yaml
+rapidfuzz       # optionnel : liaison approchée (entity linking)
+pytest

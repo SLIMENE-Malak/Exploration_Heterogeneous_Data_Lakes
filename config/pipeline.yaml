@@ -1,0 +1,27 @@
+# Paramètres du pipeline. Aucun seuil en dur dans le code.
+# Toutes les valeurs ci-dessous sont initiales et À CALIBRER sur le lot de développement.
+
+seed: 42
+
+profiling:
+  sample_size: 20          # lignes échantillonnées (alignées) pour le contexte
+
+rules:
+  match_ratio_threshold: 0.8
+
+kb:
+  index_path: data/knowledge_bases/
+  fuzzy_matching: false
+  fuzzy_threshold: null    # à régler sur le développement
+
+llm:
+  enabled: true
+  mode: benchmark          # benchmark | exploratory
+  provider: null           # décision ouverte (Ollama local ou API)
+  model: null
+  max_retries: 2
+  token_budget: null
+  prompt_version: null
+
+validation:
+  conflict_policy: null    # décision ouverte, à définir sur le lot de développement
